@@ -2,7 +2,7 @@
 
 **Infraestrutura • Automação • IA**
 
-Estudante de Análise e Desenvolvimento de Sistemas, em São Paulo, construindo soluções com Linux, Docker, APIs e DevOps. Transformo aprendizado em projetos reais e documento o processo — inclusive os incidentes no caminho.
+Analista de Desenvolvimento de Sistemas, em São Paulo, construindo soluções com Linux, Docker, APIs e DevOps. Transformo aprendizado em projetos reais e documento o processo — inclusive os incidentes no caminho.
 
 Atualmente busco oportunidades de **estágio, júnior ou trainee** em backend, agentes de IA, automação e dados.
 
@@ -10,7 +10,7 @@ Atualmente busco oportunidades de **estágio, júnior ou trainee** em backend, a
 
 O **[CaseTrack](https://github.com/nexflowdx/CaseTrack)** é meu projeto principal: um sistema automatizado e apoiado por IA para registro de ocorrências escolares, em uso real no dia a dia de uma escola.
 
-Antes, cada ocorrência era escrita à mão e levava cerca de **30 minutos**. Com o CaseTrack, o usuário responde perguntas guiadas em linguagem natural pelo celular, a IA formaliza o texto no modelo oficial da escola com correções gramaticais e de concordância, e o sistema gera um PDF pronto para impressão e envia a ocorrência em tempo real para a equipe gestora — sempre com revisão e validação humana final antes de aprovar.
+Antes, cada ocorrência era escrita à mão e levava cerca de **30 minutos**. Com o CaseTrack, o usuário responde perguntas guiadas em linguagem natural pelo celular, a IA formaliza o texto no modelo oficial da escola com correções gramaticais e de concordância, o sistema gera um PDF pronto para impressão e envia a ocorrência em tempo real para a equipe gestora — sempre com revisão e validação humana final antes de aprovar.
 
 **Resultados em produção:**
 
@@ -32,7 +32,7 @@ Antes, cada ocorrência era escrita à mão e levava cerca de **30 minutos**. Co
 ## 📚 No momento
 
 - Aprofundando backend com Python e APIs
-- Estudando agentes de IA e sistemas multiagentes
+- Construindo agentes de IA e sistemas multiagentes
 - Formação contínua em nuvem (AWS) e IA aplicada à gestão de projetos
 
 ## 📫 Contato
